@@ -1,0 +1,7 @@
+numpy
+polars
+adbc-driver-postgresql
+connectorx
+matplotlib
+pyarrow
+psycopg[binary]
