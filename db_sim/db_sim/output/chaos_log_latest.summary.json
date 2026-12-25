@@ -1,0 +1,90 @@
+{
+  "run_id": "run_20260728T010809Z_6396",
+  "generated_at_utc": "2026-07-28T01:08:09Z",
+  "traffic_mode": "gaussian",
+  "traffic_window": "workday",
+  "traffic_profile_source": "C:\\Users\\basha\\Documents\\AIorchestration\\db_sim\\traffic_profile.default.json",
+  "effective_traffic_profile": {
+    "workday_minutes": 600.0,
+    "cycle_minutes": 1440.0,
+    "lunch_time_minutes": 300.0,
+    "baseline_rate_per_minute": 0.16,
+    "integration_step_minutes": 1.0,
+    "traffic_window": "workday",
+    "morning_peak": {
+      "distance_from_lunch_minutes": 150.0,
+      "sigma_minutes": 55.0,
+      "amplitude_rate_per_minute": 0.55
+    },
+    "afternoon_peak": {
+      "distance_from_lunch_minutes": 150.0,
+      "sigma_minutes": 60.0,
+      "amplitude_rate_per_minute": 0.65
+    },
+    "action_gap_seconds": {
+      "low_load": {
+        "min": 18,
+        "max": 90
+      },
+      "high_load": {
+        "min": 3,
+        "max": 24
+      }
+    }
+  },
+  "attack_counts_requested": {
+    "brute_force": 5,
+    "lateral_movement": 5,
+    "privilege_escalation": 5,
+    "data_exfiltration": 5
+  },
+  "attack_campaigns_started": {
+    "brute_force": 5,
+    "data_exfiltration": 5,
+    "privilege_escalation": 5,
+    "lateral_movement": 5,
+    "credential_compromise_chain": 1
+  },
+  "summary": {
+    "total_rows": 10000,
+    "attack_rows": 242,
+    "attack_type_counts": {
+      "benign": 9758,
+      "brute_force": 87,
+      "data_exfiltration": 68,
+      "privilege_escalation": 24,
+      "lateral_movement": 49,
+      "credential_compromise_chain": 14
+    },
+    "schema_error_count": 0,
+    "schema_errors_preview": [],
+    "ioc_presence": {
+      "brute_force": true,
+      "lateral_movement": true,
+      "privilege_escalation": true,
+      "data_exfiltration": true,
+      "causal_chain": false
+    },
+    "causal_chain_detail": null,
+    "attack_types_seen": [
+      "brute_force",
+      "credential_compromise_chain",
+      "data_exfiltration",
+      "lateral_movement",
+      "privilege_escalation"
+    ],
+    "attack_counts_requested": {
+      "brute_force": 5,
+      "lateral_movement": 5,
+      "privilege_escalation": 5,
+      "data_exfiltration": 5
+    },
+    "attack_campaigns_started": {
+      "brute_force": 5,
+      "data_exfiltration": 5,
+      "privilege_escalation": 5,
+      "lateral_movement": 5,
+      "credential_compromise_chain": 1
+    }
+  }
+}
